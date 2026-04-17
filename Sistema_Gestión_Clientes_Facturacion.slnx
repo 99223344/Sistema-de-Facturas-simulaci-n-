@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Sistema_Gestión_Clientes_Facturacion/Sistema_Gestión_Clientes_Facturacion.vcxproj" Id="a36c64ad-bf5c-40e4-a434-ca2767bbf2af" />
+</Solution>
